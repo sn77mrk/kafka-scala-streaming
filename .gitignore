@@ -1,0 +1,11 @@
+target/
+project/target/
+project/project/
+.bsp/
+.venv/
+__pycache__/
+.pytest_cache/
+results/out/
+results/checkpoints/
+results/input/
+spark-warehouse/
